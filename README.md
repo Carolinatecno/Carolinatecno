@@ -8,7 +8,7 @@
 * 🎓 **Estudiando en:** [UTN - Facultad Regional Santa Fe](https://www.frsf.utn.edu.ar/)  
   <br>
   <a href="https://www.frsf.utn.edu.ar/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/UTN_logo.jpg/150px-UTN_logo.jpg" alt="Logo UTN" width="100">
+    <img src="https://www.frsf.utn.edu.ar/templates/utn17/img/utnsantafe-color.png" alt="Logo UTN" width="100">
   </a>
 ---
 
