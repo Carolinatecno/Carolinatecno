@@ -1,16 +1,30 @@
-## Hi there 👋
+# ¡Hola! Soy Caro 👋
 
-<!--
-**Carolinatecno/Carolinatecno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Desarrolladora de Software y Estudiante
 
-Here are some ideas to get you started:
+¡Bienvenida/o a mi perfil de GitHub! Acá comparto mis proyectos, mi código y mi progreso en el mundo de la tecnología.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🔭 **Actualmente trabajando en:** Un proyecto de desarrollo junto a mi amigo [Char Dev](https://github.com/techniciandev).
+* 🎓 **Estudiando en:** [UTN - Facultad Regional Santa Fe](https://www.frsf.utn.edu.ar/)  
+  <br>
+  <a href="https://www.frsf.utn.edu.ar/" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/UTN_logo.jpg/150px-UTN_logo.jpg" alt="Logo UTN" width="100">
+  </a>
+---
+
+### 🛠️ Mi Stack Tecnológico
+
+**Lenguajes y Tecnologías:** ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/-Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![JSON](https://img.shields.io/badge/-JSON-000000?style=flat&logo=json&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL_Workbench-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**IDEs y Editores de Código:** ![VS Code](https://img.shields.io/badge/-VS_Code-007AC1?style=flat&logo=visual-studio-code&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/-Visual_Studio_(.NET)-5C2D91?style=flat&logo=visual-studio&logoColor=white)
+![NetBeans](https://img.shields.io/badge/-NetBeans-1B6AC6?style=flat&logo=apache-netbeans&logoColor=white)
+
+---
+*Transformando ideas en código.* 
