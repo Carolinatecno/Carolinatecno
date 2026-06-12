@@ -4,7 +4,7 @@
 
 ¡Bienvenida/o a mi perfil de GitHub! Acá comparto mis proyectos, mi código y mi progreso en el mundo de la tecnología.
 
-* 🔭 **Actualmente trabajando en:** Un proyecto de desarrollo junto a mi amigo [Char Dev](https://github.com/techniciandev).
+* 🔭 **Actualmente trabajando en:** Un proyecto de desarrollo junto a mi amigo [Char Dev](https://github.com/chardeveloper).
 * 🎓 **Estudiando en:** [UTN - Facultad Regional Santa Fe](https://www.frsf.utn.edu.ar/)  
   <br>
   <a href="https://www.frsf.utn.edu.ar/" target="_blank">
